@@ -86,4 +86,8 @@ If you use LADeQ or its generated implementations in your research, please cite 
 }
 ```
 
-Copyright © 2026 Toyota Motor Corporation. All Rights Reserved. See [LICENSE](LICENSE).
+## License
+
+The LADeQ code is licensed under the [Apache License, Version 2.0](LICENSE).
+
+Copyright © 2026 Toyota Motor Corporation.
