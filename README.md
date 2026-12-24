@@ -1,12 +1,17 @@
 # LADeQ
 
 ## Overview
+LADeQ (LLM-guided Automatic approximation Design for Quantum chemistry) is a framework for test-time discovery of approximation algorithms in quantum chemistry.
 
-LADeQ (LLM-guided Automatic approximation Design for Quantum chemistry) searches for ways to reduce the cost of an electronic-structure calculation while keeping the error in its correlation energy within a specified tolerance. This repository contains the authors’ implementation of [LLM-Guided Test-Time Discovery of Quantum-Chemical Approximation Algorithms](https://arxiv.org/abs/2606.20729), with PySCF-based solvers for coupled-cluster singles and doubles (CCSD) and configuration interaction singles and doubles (CISD).
+Instead of choosing from a predefined set of approximation methods or training a surrogate model, LADeQ uses the reasoning capabilities of LLMs to construct approximation algorithms directly within existing electronic-structure solvers. It explores algorithmic ideas across scientific disciplines, translates them into executable code, and uses feedback from actual simulations to refine them toward specified accuracy and runtime targets.
 
-![Three phases of LADeQ: identify a bottleneck and propose an approximation, implement it in the solver, and refine it using benchmark feedback.](docs/overview.png)
+This enables on-demand, objective-driven approximation design without task-specific training or curated datasets. The resulting implementations are transparent and inspectable, with quantitatively evaluated accuracy–efficiency trade-offs.
 
-*The LADeQ workflow, from the manuscript.*
+This repository contains the authors' implementation of [LLM-Guided Test-Time Discovery of Quantum-Chemical Approximation Algorithms](https://arxiv.org/abs/2606.20729), with PySCF-based solvers for coupled-cluster singles and doubles (CCSD) and configuration interaction singles and doubles (CISD).
+
+![Overview of the LADeQ workflow.](docs/overview.png)
+
+*The LADeQ workflow*
 
 1. **Propose.** A large language model examines the baseline solver and its execution trace, identifies a computational bottleneck, and proposes an approximation.
 2. **Implement.** The model translates the proposal into Python code. Independent trials can produce different implementations of the same idea.
