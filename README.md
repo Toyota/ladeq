@@ -11,7 +11,7 @@ This repository contains the authors' implementation of [LLM-Guided Test-Time Di
 
 ![Overview of the LADeQ workflow.](docs/overview.png)
 
-*The LADeQ workflow*
+The LADeQ workflow:
 
 1. **Propose.** A large language model examines the baseline solver and its execution trace, identifies a computational bottleneck, and proposes an approximation.
 2. **Implement.** The model translates the proposal into Python code. Independent trials can produce different implementations of the same idea.
@@ -90,4 +90,6 @@ If you use LADeQ or its generated implementations in your research, please cite 
 
 The LADeQ code is licensed under the [Apache License, Version 2.0](LICENSE).
 
-Copyright © 2026 Toyota Motor Corporation.
+Copyright © 2026 Toyota Motor Corporation for the original LADeQ code and its modifications to PySCF.
+
+The benchmark solvers include code from [PySCF](https://github.com/pyscf/pyscf), also licensed under Apache-2.0. `CCSD/ccsd.py` adapts PySCF's `pyscf/cc/ccsd.py`; `CISD/cisd.py` adapts `pyscf/ci/cisd.py` and includes helpers from `pyscf/cc/ccsd.py`. The original PySCF code retains its upstream copyright. See [NOTICE](NOTICE) for the PySCF developers' attribution.

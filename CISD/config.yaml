@@ -1,0 +1,4 @@
+target_file: "cisd.py"
+bench_tag: "cisd"
+max_suggestion: 1
+max_debug_repetition: 5

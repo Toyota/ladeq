@@ -1,0 +1,4 @@
+target_file: "ccsd.py"
+bench_tag: "ccsd"
+max_suggestion: 20
+max_debug_repetition: 5
